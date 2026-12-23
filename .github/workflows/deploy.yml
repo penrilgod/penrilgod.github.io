@@ -18,7 +18,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest'
+          hugo-version: 0.164.0
           extended: true # 테마에 따라 extended 버전이 필요할 수 있음
 
       - name: Build Site
